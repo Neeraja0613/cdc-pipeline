@@ -1,0 +1,70 @@
+# ------------------------------
+# Environment variables
+# ------------------------------
+.env
+.env.*
+!.env.example
+
+# ------------------------------
+# Docker
+# ------------------------------
+docker-compose.override.yml
+*.log
+
+# ------------------------------
+# Database volumes / data
+# ------------------------------
+postgres-data/
+pgdata/
+data/
+*.sql.backup
+
+# ------------------------------
+# Kafka / Connect offsets
+# ------------------------------
+kafka-logs/
+connect-offsets/
+connect-configs/
+connect-status/
+
+# ------------------------------
+# Node (if consumer is Node.js)
+# ------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ------------------------------
+# Python (if consumer is Python)
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# ------------------------------
+# IDE / Editor files
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Build / temp files
+# ------------------------------
+dist/
+build/
+tmp/
+temp/
